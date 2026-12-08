@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - ExamMaster</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+    <nav class="dash-navbar">
+        <div class="logo">ExamMaster</div>
+        <div class="user-profile">
+            <span>👋 Grade 10</span>
+            <a href="index.html" class="btn-logout">Logout</a>
+        </div>
+    </nav>
+    <main class="dashboard-content">
+        <header class="welcome-header">
+            <h1>Welcome back, Student!</h1>
+            <p>Ready to ace your exams? Pick up where you left off or start a new training session.</p>
+        </header>
+        <div class="action-banner">
+            <div class="banner-text">
+                <h3>Continue Training</h3>
+                <p>Grade 10 Mathematics - Algebra Basics</p>
+            </div>
+            <a href="exams.html" class="btn btn-primary">Resume Exam</a>
+        </div>
+        <section class="history-section">
+            <h2>Your Recent Scores</h2>
+            <div id="history-list" class="history-list">
+                <p style="color: #94a3b8;">No exams taken yet. Start a quiz to see your scores!</p>
+            </div>
+        </section>
+        <section class="subject-section">
+            <h2>Your Subjects</h2>
+            <div class="subject-grid">
+                <a href="exams.html" class="subject-card"><div class="icon">📐</div><h3>Mathematics</h3><p>12 Exams Available</p></a>
+                <a href="exams.html" class="subject-card"><div class="icon">🧪</div><h3>Physics</h3><p>8 Exams Available</p></a>
+                <a href="exams.html" class="subject-card"><div class="icon">🧬</div><h3>Biology</h3><p>10 Exams Available</p></a>
+                <a href="exams.html" class="subject-card"><div class="icon">📖</div><h3>English</h3><p>15 Exams Available</p></a>
+                <a href="exams.html" class="subject-card"><div class="icon">🌍</div><h3>Geography</h3><p>6 Exams Available</p></a>
+                <a href="exams.html" class="subject-card"><div class="icon">⚗️</div><h3>Chemistry</h3><p>9 Exams Available</p></a>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
