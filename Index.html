@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[YOUR TITLE HERE] - Secondary School Examination</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">ExamMaster</div>
+        <ul class="nav-links">
+            <li><a href="#exams">Exams</a></li>
+            <li><a href="#training">Training</a></li>
+            <li><a href="#admin">Create Exam</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="dashboard.html" class="btn btn-login">Log In</a>
+            <a href="register.html" class="btn btn-register">Register</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">[YOUR TITLE HERE]</h1>
+            <p class="fade-in delay-1">Master your Grade 9-12 exams with our comprehensive exam collections and targeted training modules. Practice, learn, and excel.</p>
+            <div class="hero-buttons fade-in delay-2">
+                <a href="#exams" class="btn btn-primary">Browse Exam Collections</a>
+                <a href="#admin" class="btn btn-secondary">Start Training</a>
+            </div>
+        </div>
+        <div class="hero-graphic fade-in delay-3">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </header>
+
+    <section class="features" id="training">
+        <div class="feature-card">
+            <h3>📚 Exam Collections</h3>
+            <p>Access a vast library of past exams and practice papers for Grades 9-12, organized by subject.</p>
+        </div>
+        <div class="feature-card">
+            <h3>🎯 Targeted Training</h3>
+            <p>Take focused practice tests designed to strengthen your weak points and build exam confidence.</p>
+        </div>
+        <div class="feature-card">
+            <h3>📈 Track Progress</h3>
+            <p>Get instant automatic marking and detailed explanations to see exactly how you are improving.</p>
+        </div>
+    </section>
+
+    <section class="admin-section" id="admin">
+        <div class="admin-container">
+            <h2>Creator Studio 🛠️</h2>
+            <p class="admin-subtitle">Add new questions, edit existing ones, attach PDFs, and reference books for your students.</p>
+            
+            <form class="question-form">
+                <div class="form-group">
+                    <label for="question-text">Question</label>
+                    <textarea id="question-text" rows="3" placeholder="Type your question here..."></textarea>
+                </div>
+
+                <div class="options-grid">
+                    <div class="form-group"><label for="opt-a">Option A</label><input type="text" id="opt-a" placeholder="e.g., 5"></div>
+                    <div class="form-group"><label for="opt-b">Option B</label><input type="text" id="opt-b" placeholder="e.g., 10"></div>
+                    <div class="form-group"><label for="opt-c">Option C</label><input type="text" id="opt-c" placeholder="e.g., 15"></div>
+                    <div class="form-group"><label for="opt-d">Option D</label><input type="text" id="opt-d" placeholder="e.g., 20"></div>
+                </div>
+
+                <div class="options-grid">
+                    <div class="form-group">
+                        <label for="correct-answer">Correct Answer</label>
+                        <select id="correct-answer">
+                            <option value="A">Option A</option>
+                            <option value="B">Option B</option>
+                            <option value="C">Option C</option>
+                            <option value="D">Option D</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="book-ref">Book Reference</label>
+                        <input type="text" id="book-ref" placeholder="e.g., Grade 10 Math, Page 45">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="pdf-upload">Attach PDF (Optional)</label>
+                    <div class="file-upload-wrapper">
+                        <input type="file" id="pdf-upload" accept=".pdf">
+                        <span class="file-hint">Max size: 10MB</span>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" onclick="clearForm()">Clear</button>
+                    <button type="button" class="btn btn-primary" onclick="saveQuestion()">Save Question</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
