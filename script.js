@@ -237,3 +237,264 @@ window.addEventListener('scroll', () => {
         else { navbar.style.backgroundColor = 'rgba(10, 17, 40, 0.85)'; navbar.style.boxShadow = 'none'; }
     }
 });
+// ==========================================
+// BIOLOGY GRADE 9 - UNIT 1 QUESTION BANK
+// ==========================================
+const biologyUnit1Bank = [
+    {
+        question: "Which of the following best describes the relationship between biology and technology?",
+        a: "Technology is a branch of biology.",
+        b: "Biology provides the principles, and technology provides the tools to apply them.",
+        c: "They are completely independent fields of study.",
+        d: "Biology only uses old technology to study ancient fossils.",
+        correct: "Option B",
+        reference: "Grade 9 Biology, Unit 1: Introduction to Biology"
+    },
+    {
+        question: "A scientist discovers a new organism in a deep-sea vent. To determine if it is truly 'alive,' which characteristic is the most definitive?",
+        a: "It moves in response to light.",
+        b: "It is made of cells.",
+        c: "It produces waste gases.",
+        d: "It is composed of complex molecules.",
+        correct: "Option B",
+        reference: "Grade 9 Biology, Unit 1: Characteristics of Life"
+    },
+    {
+        question: "Which sequence correctly represents the levels of biological organization from simplest to most complex?",
+        a: "Cell → Tissue → Organ → Organ System → Organism",
+        b: "Tissue → Cell → Organism → Organ System → Organ",
+        c: "Organ → Organ System → Tissue → Cell → Organism",
+        d: "Cell → Organ → Tissue → Organism → Organ System",
+        correct: "Option A",
+        reference: "Grade 9 Biology, Unit 1: Levels of Organization"
+    },
+    {
+        question: "A student observes a plant cell and an animal cell under a microscope. What is the primary reason the plant cell maintains a rigid, box-like shape while the animal cell is round?",
+        a: "The plant cell has a larger nucleus.",
+        b: "The plant cell contains chloroplasts.",
+        c: "The plant cell has a rigid cell wall made of cellulose.",
+        d: "The animal cell lacks a cell membrane.",
+        correct: "Option C",
+        reference: "Grade 9 Biology, Unit 1: Cell Structure"
+    },
+    {
+        question: "Which biological tool would be most appropriate to observe the detailed structure of a mitochondrion inside a cell?",
+        a: "Hand lens",
+        b: "Light microscope",
+        c: "Electron microscope",
+        d: "Magnifying glass",
+        correct: "Option C",
+        reference: "Grade 9 Biology, Unit 1: Tools of Biology"
+    },
+    {
+        question: "In an experiment testing how sunlight affects plant growth, what is the dependent variable?",
+        a: "The amount of sunlight.",
+        b: "The type of soil used.",
+        c: "The height of the plant.",
+        d: "The amount of water given.",
+        correct: "Option C",
+        reference: "Grade 9 Biology, Unit 1: The Scientific Method"
+    },
+    {
+        question: "Why is a control group essential in a scientific experiment?",
+        a: "To ensure the experiment is completed quickly.",
+        b: "To provide a baseline for comparison to see the effect of the independent variable.",
+        c: "To prove the hypothesis is correct.",
+        d: "To test multiple variables at the same time.",
+        correct: "Option B",
+        reference: "Grade 9 Biology, Unit 1: Experimental Design"
+    },
+    {
+        question: "Which of the following is an example of an organ system?",
+        a: "The heart",
+        b: "Muscle tissue",
+        c: "A red blood cell",
+        d: "The circulatory system",
+        correct: "Option D",
+        reference: "Grade 9 Biology, Unit 1: Levels of Organization"
+    },
+    {
+        question: "A researcher wants to test a new fertilizer on corn. Which setup represents a valid controlled experiment?",
+        a: "Group A gets fertilizer and full sun; Group B gets no fertilizer and full shade.",
+        b: "Group A gets fertilizer and full sun; Group B gets no fertilizer and full sun.",
+        c: "Group A gets fertilizer; Group B gets double the water.",
+        d: "Group A gets fertilizer and is measured at noon; Group B gets no fertilizer and is measured at night.",
+        correct: "Option B",
+        reference: "Grade 9 Biology, Unit 1: Experimental Design"
+    },
+    {
+        question: "The statement 'If a plant receives more than 6 hours of sunlight a day, then it will grow taller' is an example of:",
+        a: "A scientific law.",
+        b: "A theory.",
+        c: "A hypothesis.",
+        d: "An observation.",
+        correct: "Option C",
+        reference: "Grade 9 Biology, Unit 1: The Scientific Method"
+    },
+    {
+        question: "Which characteristic of life is demonstrated when a sunflower turns its head to face the sun?",
+        a: "Reproduction",
+        b: "Homeostasis",
+        c: "Response to stimuli",
+        d: "Evolution",
+        correct: "Option C",
+        reference: "Grade 9 Biology, Unit 1: Characteristics of Life"
+    },
+    {
+        question: "Sweating when you are hot is an example of which life process?",
+        a: "Excretion",
+        b: "Maintaining homeostasis",
+        c: "Cellular respiration",
+        d: "Growth",
+        correct: "Option B",
+        reference: "Grade 9 Biology, Unit 1: Characteristics of Life"
+    },
+    {
+        question: "What is the primary function of the cell membrane?",
+        a: "To produce energy for the cell.",
+        b: "To control what enters and leaves the cell.",
+        c: "To store genetic information.",
+        d: "To provide a rigid structure for the cell.",
+        correct: "Option B",
+        reference: "Grade 9 Biology, Unit 1: Cell Structure"
+    },
+    {
+        question: "Which of the following is NOT a characteristic of all living things?",
+        a: "The ability to reproduce.",
+        b: "The ability to move from place to place.",
+        c: "The ability to grow and develop.",
+        d: "The ability to obtain and use energy.",
+        correct: "Option B",
+        reference: "Grade 9 Biology, Unit 1: Characteristics of Life"
+    },
+    {
+        question: "A scientist uses a light microscope with an ocular lens of 10x and an objective lens of 40x. What is the total magnification?",
+        a: "50x",
+        b: "400x",
+        c: "4x",
+        d: "1000x",
+        correct: "Option B",
+        reference: "Grade 9 Biology, Unit 1: Tools of Biology"
+    },
+    {
+        question: "If you are examining a specimen under a microscope and the image is too dark, what should you adjust?",
+        a: "The coarse adjustment knob.",
+        b: "The diaphragm.",
+        c: "The stage clips.",
+        d: "The objective lens.",
+        correct: "Option B",
+        reference: "Grade 9 Biology, Unit 1: Tools of Biology"
+    },
+    {
+        question: "Why do scientists use the scientific method?",
+        a: "To guarantee their experiment will succeed.",
+        b: "To ensure their experiments are unbiased, logical, and reproducible.",
+        c: "To prove theories beyond any doubt.",
+        d: "To avoid having to write down their data.",
+        correct: "Option B",
+        reference: "Grade 9 Biology, Unit 1: The Scientific Method"
+    },
+    {
+        question: "Which organelle is considered the 'powerhouse' of the cell because it converts glucose into usable energy (ATP)?",
+        a: "Ribosome",
+        b: "Nucleus",
+        c: "Mitochondria",
+        d: "Vacuole",
+        correct: "Option C",
+        reference: "Grade 9 Biology, Unit 1: Cell Structure"
+    },
+    {
+        question: "In a data table, where should the independent variable be placed?",
+        a: "In the title of the table.",
+        b: "On the right column.",
+        c: "On the left column.",
+        d: "In the footnotes.",
+        correct: "Option C",
+        reference: "Grade 9 Biology, Unit 1: Experimental Design"
+    },
+    {
+        question: "A theory differs from a hypothesis because a theory:",
+        a: "Is just a guess.",
+        b: "Has been tested and supported by a large body of evidence over time.",
+        c: "Is less important than a hypothesis.",
+        d: "Cannot be changed or disproven.",
+        correct: "Option B",
+        reference: "Grade 9 Biology, Unit 1: The Scientific Method"
+    }
+];
+
+// ==========================================
+// FORM AUTO-FILL FUNCTION
+// ==========================================
+// Since you don't have a database yet, this function will automatically 
+// fill your "Creator Studio" form so you can click "Save Question" manually.
+
+let currentQuestionIndex = 0;
+
+function loadNextBiologyQuestion() {
+    // 1. Get the question data
+    const q = biologyUnit1Bank[currentQuestionIndex];
+
+    // 2. Find the HTML elements (based on the IDs in your screenshot)
+    const questionText = document.getElementById("question-text");
+    const optA = document.getElementById("opt-a");
+    const optB = document.getElementById("opt-b");
+    const optC = document.getElementById("opt-c");
+    const optD = document.getElementById("opt-d");
+    // Assuming you add an ID to your select dropdown in HTML (e.g., id="correct-answer")
+    const correctAns = document.getElementById("correct-answer"); 
+    // Assuming you add an ID to the reference input (e.g., id="book-ref")
+    const bookRef = document.getElementById("book-ref"); 
+
+    // 3. Fill the form with the data
+    if (questionText) questionText.value = q.question;
+    if (optA) optA.value = q.a;
+    if (optB) optB.value = q.b;
+    if (optC) optC.value = q.c;
+    if (optD) optD.value = q.d;
+    
+    // Note: If your select dropdown uses different values, you might need to adjust this
+    if (correctAns) correctAns.value = q.correct; 
+    if (bookRef) bookRef.value = q.reference;
+
+    // 4. Move to the next question for the next time you click the button
+    currentQuestionIndex++;
+    
+    // Reset back to the beginning if we reach the end
+    if (currentQuestionIndex >= biologyUnit1Bank.length) {
+        currentQuestionIndex = 0;
+        alert("You have reached the end of the Biology Unit 1 bank! Starting over.");
+    }
+}
+
+// ==========================================
+// CREATE A BUTTON TO TRIGGER THE FILL
+// ==========================================
+// This code will automatically add a button to your webpage next to the form
+document.addEventListener("DOMContentLoaded", function() {
+    const form = document.querySelector(".question-form");
+    
+    if (form) {
+        const autoFillBtn = document.createElement("button");
+        autoFillBtn.type = "button";
+        autoFillBtn.innerText = "Auto-Fill Next Question";
+        autoFillBtn.style.backgroundColor = "#3b82f6"; // Blue color
+        autoFillBtn.style.color = "white";
+        autoFillBtn.style.padding = "10px";
+        autoFillBtn.style.marginTop = "15px";
+        autoFillBtn.style.marginRight = "10px";
+        autoFillBtn.style.border = "none";
+        autoFillBtn.style.borderRadius = "5px";
+        autoFillBtn.style.cursor = "pointer";
+
+        autoFillBtn.addEventListener("click", loadNextBiologyQuestion);
+
+        // Add the button right before the "Save Question" button
+        const saveBtn = form.querySelector(".btn-primary"); // Adjust class if needed
+        if (saveBtn) {
+            saveBtn.parentNode.insertBefore(autoFillBtn, saveBtn);
+        } else {
+            form.appendChild(autoFillBtn);
+        }
+    }
+});
